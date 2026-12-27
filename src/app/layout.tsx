@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://lostinflight.com"),
   title: "lost in flight",
   description: "Somewhere between departure and direction.",
+  alternates: { canonical: "./" },
   openGraph: {
     title: "lost in flight",
     description: "Somewhere between departure and direction.",
